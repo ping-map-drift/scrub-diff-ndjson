@@ -1,0 +1,1 @@
+Reads git diff lines from stdin to detect ZFS scrub or MIDI asset changes and emits UTC-stamped NDJSON records for nginx ops hooks.
