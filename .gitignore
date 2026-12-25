@@ -1,0 +1,5 @@
+# ping-map-drift/scrub-diff-ndjson
+coverage/
+*.log
+.DS_Store
+*.local
